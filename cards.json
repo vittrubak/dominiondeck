@@ -1,0 +1,2609 @@
+[
+ {
+  "name": "Cellar",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Chapel",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Moat",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Harbinger",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Merchant",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Vassal",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Village",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Workshop",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Bureaucrat",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Gardens",
+  "cost": 4,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Militia",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Moneylender",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Poacher",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Remodel",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Smithy",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Throne Room",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Bandit",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Council Room",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Festival",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Laboratory",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Library",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Market",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Mine",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Sentry",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Witch",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Artisan",
+  "cost": 6,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Base",
+  "poolLevel": 1
+ },
+ {
+  "name": "Beggar",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 5
+ },
+ {
+  "name": "Black Cat",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Attack",
+   "Reaction"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Candlestick Maker",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 5
+ },
+ {
+  "name": "Courtyard",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Crossroads",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 5
+ },
+ {
+  "name": "Duchess",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 5,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Fool's Gold",
+  "cost": 2,
+  "types": [
+   "Treasure",
+   "Reaction"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 5
+ },
+ {
+  "name": "Grotto",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Hamlet",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Haven",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Lackeys",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Pawn",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Pearl Diver",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Raze",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 5
+ },
+ {
+  "name": "Snake Witch",
+  "cost": 2,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 3
+ },
+ {
+  "name": "Squire",
+  "cost": 2,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Acting Troupe",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Ambassador",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Amulet",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 3
+ },
+ {
+  "name": "Anvil",
+  "cost": 3,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3
+ },
+ {
+  "name": "Aristocrat",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 3
+ },
+ {
+  "name": "Astrolabe",
+  "cost": 3,
+  "types": [
+   "Treasure",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Camel Train",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Caravan Guard",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration",
+   "Reaction"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 5
+ },
+ {
+  "name": "Cargo Ship",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Craftsman",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Dungeon",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 3
+ },
+ {
+  "name": "Experiment",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 4
+ },
+ {
+  "name": "Farmers' Market",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Gathering"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Fishing Village",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Fortune Teller",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Gear",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 3
+ },
+ {
+  "name": "Goatherd",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Guard Dog",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 5
+ },
+ {
+  "name": "Chariot Race",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Church",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Promos",
+  "poolLevel": 4
+ },
+ {
+  "name": "Loan",
+  "cost": 3,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Lookout",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Market Square",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 5
+ },
+ {
+  "name": "Masquerade",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Menagerie",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Monkey",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 5
+ },
+ {
+  "name": "Oasis",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 2
+ },
+ {
+  "name": "Root Cellar",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Sage",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Sea Chart",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Sentinel",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 2
+ },
+ {
+  "name": "Shanty Town",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Sheepdog",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Shop",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3
+ },
+ {
+  "name": "Smugglers",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Snowy Village",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Steward",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Stockpile",
+  "cost": 3,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Storeroom",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Stowaway",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Duration",
+   "Reaction"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 5
+ },
+ {
+  "name": "Swindler",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Warehouse",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Watchtower",
+  "cost": 3,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Wishing Well",
+  "cost": 3,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Advisor",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3
+ },
+ {
+  "name": "Armory",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Baron",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Bishop",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4
+ },
+ {
+  "name": "Blockade",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 5
+ },
+ {
+  "name": "Bounty Hunter",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Cabin Boy",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Caravan",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Cardinal",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Carpenter",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Clerk",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Reaction",
+   "Attack"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Conclave",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Nocturne",
+  "poolLevel": 3
+ },
+ {
+  "name": "Conspirator",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Courier",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 2
+ },
+ {
+  "name": "Crucible",
+  "cost": 4,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Cutpurse",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Diplomat",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 5
+ },
+ {
+  "name": "Dismantle",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Promos",
+  "poolLevel": 2
+ },
+ {
+  "name": "Envoy",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Promos",
+  "poolLevel": 3
+ },
+ {
+  "name": "Farmhands",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 4
+ },
+ {
+  "name": "Farming Village",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Feodum",
+  "cost": 4,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Fortress",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Fortune Hunter",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 2
+ },
+ {
+  "name": "Gondola",
+  "cost": 4,
+  "types": [
+   "Treasure",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "Hideout",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 4
+ },
+ {
+  "name": "Horse Traders",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 5,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Innkeeper",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Inventor",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Investment",
+  "cost": 4,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4
+ },
+ {
+  "name": "Ironmonger",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Ironworks",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 4
+ },
+ {
+  "name": "Magpie",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 3
+ },
+ {
+  "name": "Maroon",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 5
+ },
+ {
+  "name": "Messenger",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 4
+ },
+ {
+  "name": "Mill",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Victory"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Mining Village",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Monument",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4
+ },
+ {
+  "name": "Mountain Village",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 2
+ },
+ {
+  "name": "Navigator",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Noble Brigand",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Nomad Camp",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Nomads",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Patron",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Plaza",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 5
+ },
+ {
+  "name": "Port",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 4
+ },
+ {
+  "name": "Priest",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Rats",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Remake",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Research",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 3
+ },
+ {
+  "name": "Rope",
+  "cost": 4,
+  "types": [
+   "Treasure",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Royal Galley",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Sacrifice",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Salvager",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Scavenger",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Sea Hag",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Secret Passage",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Silk Merchant",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Silk Road",
+  "cost": 4,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 3,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Spice Merchant",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 3
+ },
+ {
+  "name": "Swamp Shacks",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "Taxman",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Temple",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Gathering"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Tiara",
+  "cost": 4,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Tide Pools",
+  "cost": 4,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Tools",
+  "cost": 4,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "Town",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Treasure Map",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Wandering Minstrel",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Worker's Village",
+  "cost": 4,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 2
+ },
+ {
+  "name": "Archive",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 3
+ },
+ {
+  "name": "Artificer",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 4
+ },
+ {
+  "name": "Baker",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 5
+ },
+ {
+  "name": "Barbarian",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 2
+ },
+ {
+  "name": "Barge",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 3
+ },
+ {
+  "name": "Bazaar",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2
+ },
+ {
+  "name": "Berserker",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Buried Treasure",
+  "cost": 5,
+  "types": [
+   "Treasure",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "Butcher",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 5
+ },
+ {
+  "name": "Cache",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Capital",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 5
+ },
+ {
+  "name": "Capital City",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Carnival",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Cartographer",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 2
+ },
+ {
+  "name": "Catacombs",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "City",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Collection",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Corsair",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 5
+ },
+ {
+  "name": "Counterfeit",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 3
+ },
+ {
+  "name": "Counting House",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Courtier",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 5
+ },
+ {
+  "name": "Coven",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Crew",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Crystal Ball",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3
+ },
+ {
+  "name": "Displace",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Duke",
+  "cost": 5,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Embassy",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Enlarge",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Explorer",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Falconer",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Reaction"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Figurine",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "First Mate",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 4
+ },
+ {
+  "name": "Forum",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Frigate",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 5
+ },
+ {
+  "name": "Galleria",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 5
+ },
+ {
+  "name": "Gatekeeper",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Ghost Ship",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Gold Mine",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Groundskeeper",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Haggler",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 5
+ },
+ {
+  "name": "Harvest",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Hunter",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 2
+ },
+ {
+  "name": "Hunting Lodge",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 3
+ },
+ {
+  "name": "Hunting Party",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Charlatan",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Charm",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 3
+ },
+ {
+  "name": "Ill-Gotten Gains",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Imperial Envoy",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Inn",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Jester",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Journeyman",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3
+ },
+ {
+  "name": "Junk Dealer",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Kiln",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 4
+ },
+ {
+  "name": "Legionary",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 5
+ },
+ {
+  "name": "Litter",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Longship",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Lost City",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 4
+ },
+ {
+  "name": "Magnate",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 2
+ },
+ {
+  "name": "Mandarin",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Margrave",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Marchland",
+  "cost": 5,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Promos",
+  "poolLevel": 4
+ },
+ {
+  "name": "Mastermind",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 3
+ },
+ {
+  "name": "Merchant Ship",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Minion",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Mint",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4
+ },
+ {
+  "name": "Modify",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Mystic",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 3
+ },
+ {
+  "name": "Old Witch",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 2
+ },
+ {
+  "name": "Outpost",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 4
+ },
+ {
+  "name": "Patrol",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Pendant",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Pilgrim",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 2
+ },
+ {
+  "name": "Pirate",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration",
+   "Reaction"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 5
+ },
+ {
+  "name": "Quartermaster",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 5
+ },
+ {
+  "name": "Rabble",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4
+ },
+ {
+  "name": "Recruiter",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Replace",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Rice Broker",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 4
+ },
+ {
+  "name": "Sanctuary",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Menagerie",
+  "poolLevel": 5
+ },
+ {
+  "name": "Sculptor",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Sea Witch",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Seer",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 2
+ },
+ {
+  "name": "Scholar",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 2
+ },
+ {
+  "name": "Silver Mine",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "Skirmisher",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 5
+ },
+ {
+  "name": "Soothsayer",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 2
+ },
+ {
+  "name": "Specialist",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 3
+ },
+ {
+  "name": "Spices",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "Stables",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 2
+ },
+ {
+  "name": "Swap",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 4
+ },
+ {
+  "name": "Tactician",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Torturer",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Trading Post",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Tragic Hero",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Nocturne",
+  "poolLevel": 2
+ },
+ {
+  "name": "Treasure Trove",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 3
+ },
+ {
+  "name": "Upgrade",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 2
+ },
+ {
+  "name": "Venture",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Villain",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Renaissance",
+  "poolLevel": 5
+ },
+ {
+  "name": "War Chest",
+  "cost": 5,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3
+ },
+ {
+  "name": "Wharf",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Seaside",
+  "poolLevel": 3
+ },
+ {
+  "name": "Wheelwright",
+  "cost": 5,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 2
+ },
+ {
+  "name": "Wild Hunt",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Gathering"
+  ],
+  "expansion": "Empires",
+  "poolLevel": 4
+ },
+ {
+  "name": "Witch's Hut",
+  "cost": 5,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 2
+ },
+ {
+  "name": "Altar",
+  "cost": 6,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 2
+ },
+ {
+  "name": "Border Village",
+  "cost": 6,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Fairgrounds",
+  "cost": 6,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Cornucopia & Guilds",
+  "poolLevel": 3
+ },
+ {
+  "name": "Farm",
+  "cost": 6,
+  "types": [
+   "Treasure",
+   "Victory"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Farmland",
+  "cost": 6,
+  "types": [
+   "Victory"
+  ],
+  "expansion": "Hinterlands",
+  "poolLevel": 4
+ },
+ {
+  "name": "Goons",
+  "cost": 6,
+  "types": [
+   "Action",
+   "Attack"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 4,
+  "firstEditionOnly": true
+ },
+ {
+  "name": "Hireling",
+  "cost": 6,
+  "types": [
+   "Action",
+   "Duration"
+  ],
+  "expansion": "Adventures",
+  "poolLevel": 5
+ },
+ {
+  "name": "Hoard",
+  "cost": 6,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 5
+ },
+ {
+  "name": "Hunting Grounds",
+  "cost": 6,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Dark Ages",
+  "poolLevel": 4
+ },
+ {
+  "name": "Marquis",
+  "cost": 6,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Allies",
+  "poolLevel": 2
+ },
+ {
+  "name": "Nobles",
+  "cost": 6,
+  "types": [
+   "Action",
+   "Victory"
+  ],
+  "expansion": "Intrigue",
+  "poolLevel": 3
+ },
+ {
+  "name": "Samurai",
+  "cost": 6,
+  "types": [
+   "Action",
+   "Duration",
+   "Attack"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 5
+ },
+ {
+  "name": "Bank",
+  "cost": 7,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3
+ },
+ {
+  "name": "Expand",
+  "cost": 7,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 2
+ },
+ {
+  "name": "King's Cache",
+  "cost": 7,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Plunder",
+  "poolLevel": 3
+ },
+ {
+  "name": "King's Court",
+  "cost": 7,
+  "types": [
+   "Action"
+  ],
+  "expansion": "Prosperity",
+  "poolLevel": 3
+ },
+ {
+  "name": "Rice",
+  "cost": 7,
+  "types": [
+   "Treasure"
+  ],
+  "expansion": "Rising Sun",
+  "poolLevel": 3
+ }
+]
